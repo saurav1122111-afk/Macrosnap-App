@@ -1,0 +1,1 @@
+MacroSnap is an AI nutrition assistant. Take a photo of your food, or just type what you ate, and it tells you the calories, protein, vitamins, and other nutrition details. You can read the answer as text or listen to it with the voice feature, and send your summary to WhatsApp.
